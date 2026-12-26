@@ -76,6 +76,4 @@ Create users in Keycloak and assign roles (example):
 | `hello` | `hello@gmail.com` | Realm: `EMPLOYEE` |
 | `sita-admin` | `sita@gmail.com` | Realm: `EMPLOYEE`, Client (`IAM`): `ADMIN` (composite with `MANAGER`) |
 
-# Keycloak-integration-React-
-# your-repo-name
-# Keycloak-integration-React-
+
