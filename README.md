@@ -1,4 +1,4 @@
-# Employee Management & IAM Workbench
+# IAM Workbench (Keycloak integration)
 
 A Vite + React + TypeScript frontend workbench for role-gated employee management, authenticated and authorized using **Keycloak** via **OpenID Connect (OIDC)**.
 
