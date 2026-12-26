@@ -1,0 +1,27 @@
+{
+  "name": "iamwork",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@react-keycloak/web": "^3.4.0",
+    "@vitejs/plugin-react": "latest",
+    "keycloak-js": "^26.2.5",
+    "lucide-react": "latest",
+    "oidc-client-ts": "^3.5.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-oidc-context": "^3.3.1",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "latest"
+  }
+}
